@@ -1,0 +1,35 @@
+---
+layout: junior
+title: "Paint the Door Green"
+description: "Puzzle 07: Use the Chrome DevTools color picker to paint a red laser door green."
+permalink: /paint-door/
+sitemap: false
+challenge_id: "paint-door"
+tier: "Stage 3 · Junior Bosses"
+hint1: "Right-click the giant red laser door and pick Inspect! Look in the Styles panel at element.style { }."
+hint2: "Click the little red square next to background-color: #dc2626 to open the rainbow color picker, and pick any bright green color!"
+victory_message: "BZZZT! Green laser confirmed — the secret vault door slid right open!"
+lesson: "Chrome DevTools lets you change any color on any website using its built-in color picker (even turning red laser doors green!)."
+next_url: "/phone-shrink/"
+challenge_script: "/assets/junior/paint-door.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #07 &middot; Stage 3</p>
+  <h1>Paint the Door Green</h1>
+  <p class="challenge-mission">
+    This laser door is stuck on <strong>RED</strong> and won&rsquo;t open unless it turns <strong>GREEN</strong>!
+    Right-click the big red door, click <strong>Inspect</strong>, and use the color picker in <strong>Styles</strong>
+    to paint it green!
+  </p>
+</section>
+
+<section class="stage-card">
+  <div id="color-door" class="color-door" style="background-color: #dc2626;">
+    <h2 id="door-heading">RED LASER DOOR LOCKED</h2>
+    <p id="door-subline">Paint me any shade of green to open!</p>
+  </div>
+
+  <button type="button" id="scan-door-btn" class="btn btn-primary vault-btn">Scan Door Color</button>
+  <p id="door-feedback" class="feedback-banner" hidden></p>
+</section>

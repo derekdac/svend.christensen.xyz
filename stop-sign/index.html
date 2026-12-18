@@ -1,0 +1,37 @@
+---
+layout: junior
+title: "The Giant Stop Sign"
+description: "Puzzle 01: Right-click and delete the giant stop sign using Inspect."
+permalink: /stop-sign/
+sitemap: false
+challenge_id: "stop-sign"
+tier: "Stage 1 · Click & Unlock"
+hint1: "Right-click anywhere on the big red STOP sign and click Inspect at the bottom of the menu!"
+hint2: "When the highlighted <div id=\"stop-sign\"> line shows up on the right, press the Backspace or Delete key to erase it, then click Press Me to Win!"
+victory_message: "Poof! You zapped that giant stop sign right off the page!"
+lesson: "When something blocks your screen on a website, it is just an HTML box in your browser. Deleting it in Inspect removes the wall!"
+next_url: "/sleepy-robot/"
+challenge_script: "/assets/junior/stop-sign.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #01 &middot; Stage 1</p>
+  <h1>The Giant Stop Sign</h1>
+  <p class="challenge-mission">
+    A silly red stop sign is sitting right on top of the prize button! Right-click the sign, open
+    <strong>Inspect</strong>, delete the sign, and click <strong>Press Me to Win!</strong>
+  </p>
+</section>
+
+<section class="stage-card">
+  <div id="stop-arena" class="stop-arena">
+    <p id="stop-prize-msg" style="margin:0;">The prize button is waiting right here!</p>
+    <button type="button" id="prize-btn" class="btn btn-primary vault-btn">Press Me to Win!</button>
+
+    <div id="stop-sign" class="stop-sign">
+      <span class="stop-badge">STOP!</span>
+      <h2>NO KIDS ALLOWED!</h2>
+      <p>Haha! You can&rsquo;t press the button underneath me unless you delete me in Inspect!</p>
+    </div>
+  </div>
+</section>

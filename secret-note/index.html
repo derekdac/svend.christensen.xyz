@@ -1,0 +1,40 @@
+---
+layout: junior
+title: "The Secret Green Note"
+description: "Puzzle 05: Find a green HTML comment tucked inside a spy envelope."
+permalink: /secret-note/
+sitemap: false
+challenge_id: "secret-note"
+tier: "Stage 2 · Secret Words"
+hint1: "Right-click the spy envelope box and pick Inspect!"
+hint2: "Look right next to the highlighted line in the Elements box for a bright green note starting with <!-- !"
+victory_message: "Sneaky spy skills! You spotted the secret green HTML comment!"
+lesson: "HTML comments (<!-- like this -->) are notes left inside a page's code. They are invisible on screen, but anyone using Inspect can read them!"
+next_url: "/vip-nametag/"
+challenge_script: "/assets/junior/secret-note.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #05 &middot; Stage 2</p>
+  <h1>The Secret Green Note</h1>
+  <p class="challenge-mission">
+    A secret agent left a hidden green note inside the spy envelope below! You can&rsquo;t see it on the page,
+    so open <strong>Inspect</strong> on the envelope and look for the green <code>&lt;!-- ... --&gt;</code> line!
+  </p>
+</section>
+
+<section class="stage-card">
+  <div id="spy-envelope" class="envelope-box">
+    <p class="envelope-label">Top Secret Spy Envelope</p>
+    <p style="margin:0;">Nothing to see on the outside of this envelope... try peeking inside with Inspect!</p>
+    <!-- Hi Junior Hacker! The secret word is: TIGER -->
+  </div>
+
+  <h2 class="stage-title">Type the Secret Word</h2>
+  <form id="note-form" class="inline-form" novalidate>
+    <label for="note-answer" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Secret word</label>
+    <input type="text" id="note-answer" class="lab-input" placeholder="Type the secret word..." autocomplete="off">
+    <button type="submit" class="btn btn-primary">Check Word</button>
+  </form>
+  <p id="note-feedback" class="feedback-banner" hidden></p>
+</section>

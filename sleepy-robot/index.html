@@ -1,0 +1,48 @@
+---
+layout: junior
+title: "Wake Up the Sleepy Robot"
+description: "Puzzle 02: Remove the disabled attribute from a button to wake up the robot."
+permalink: /sleepy-robot/
+sitemap: false
+challenge_id: "sleepy-robot"
+tier: "Stage 1 · Click & Unlock"
+hint1: "Right-click the faded 'Wake Up Robot!' button and pick Inspect. Look at the highlighted <button> line — it has the word disabled on it!"
+hint2: "Double-click disabled=\"\" on the <button> line and delete it (or right-click the <button> line -> Edit as HTML and erase disabled), then click Wake Up Robot!"
+victory_message: "BEEP BOOP! Good morning! The robot is wide awake and ready to help!"
+lesson: "When a button on a web page looks grayed out and won't click, it often just has the word 'disabled' on its HTML tag."
+next_url: "/xray-glasses/"
+challenge_script: "/assets/junior/sleepy-robot.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #02 &middot; Stage 1</p>
+  <h1>Wake Up the Sleepy Robot</h1>
+  <p class="challenge-mission">
+    Robo-Bot fell asleep and his wake-up button is locked! Inspect the <strong>Wake Up Robot!</strong> button,
+    remove the sleep lock from its HTML tag, and press it!
+  </p>
+</section>
+
+<section class="stage-card">
+  <div class="robot-stage">
+    <div id="robot-face" class="robot-face" aria-hidden="true">
+      <svg class="robot-svg" width="120" height="104" viewBox="0 0 120 104" fill="none">
+        <line x1="60" y1="6" x2="60" y2="20" stroke="#8cb29f" stroke-width="4" stroke-linecap="round"/>
+        <circle id="robot-antenna" cx="60" cy="6" r="5" fill="#ffd166"/>
+        <rect x="14" y="20" width="92" height="72" rx="16" fill="#0c1411" stroke="#2a5943" stroke-width="4"/>
+        <g id="eyes-sleepy">
+          <path d="M32 52 Q41 60 50 52" stroke="#ffd166" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M70 52 Q79 60 88 52" stroke="#ffd166" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M48 73 Q60 73 72 73" stroke="#8cb29f" stroke-width="4" stroke-linecap="round" fill="none"/>
+        </g>
+        <g id="eyes-awake" style="display:none;">
+          <circle cx="41" cy="50" r="8" fill="#00ff88"/>
+          <circle cx="79" cy="50" r="8" fill="#00ff88"/>
+          <path d="M42 70 Q60 84 78 70" stroke="#00ff88" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+        </g>
+      </svg>
+    </div>
+    <p id="robot-status" class="robot-status">Zzz... Robo-Bot is fast asleep!</p>
+    <button type="button" id="wake-btn" class="btn btn-primary vault-btn" disabled>Wake Up Robot!</button>
+  </div>
+</section>

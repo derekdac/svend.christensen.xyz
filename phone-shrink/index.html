@@ -1,0 +1,41 @@
+---
+layout: junior
+title: "Shrink to Phone Size"
+description: "Puzzle 08: Final Boss — Turn on Phone Mode in Chrome DevTools to fit inside a mini portal."
+permalink: /phone-shrink/
+sitemap: false
+challenge_id: "phone-shrink"
+tier: "Stage 3 · Final Boss"
+hint1: "Open Inspect and look at the very top-left corner of the DevTools box for the tiny phone + tablet icon!"
+hint2: "Click that tiny phone + tablet icon (or ask Dad to press Ctrl+Shift+M / Cmd+Shift+M), then pick iPhone 12 Pro or Pixel 7 in the top Dimensions menu!"
+victory_message: "FINAL BOSS BEATEN! You are officially a Junior Master Hacker!"
+lesson: "Chrome DevTools has a magic phone button that lets your big computer pretend to be a tiny smartphone in one click!"
+challenge_script: "/assets/junior/phone-shrink.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #08 &middot; Final Boss</p>
+  <h1>Shrink to Phone Size</h1>
+  <p class="challenge-mission">
+    This mini portal only fits tiny phone screens (<code>430px</code> wide or smaller)! Use the little phone button in
+    <strong>Inspect</strong> to shrink your screen and step through!
+  </p>
+</section>
+
+<section class="stage-card">
+  <div id="portal-scanner" class="portal-scanner">
+    <p id="portal-badge" class="status-badge is-locked">Too Wide! Needs a Phone Screen</p>
+    <p id="width-readout" class="width-readout">--- px</p>
+    <p class="portal-target">Need: 430 px or smaller</p>
+
+    <div class="progress-track" aria-hidden="true" style="margin-bottom:18px;">
+      <div id="portal-bar" class="progress-fill"></div>
+    </div>
+
+    <p id="portal-message" style="margin:0 0 14px;">Your screen is too big to fit in the mini portal!</p>
+
+    <button type="button" id="portal-enter-btn" class="btn btn-emerald vault-btn" hidden>
+      Step Into the Mini Portal!
+    </button>
+  </div>
+</section>

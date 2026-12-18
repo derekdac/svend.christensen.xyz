@@ -1,0 +1,39 @@
+---
+layout: junior
+title: "Invisible Neon Ink"
+description: "Puzzle 04: Uncheck one CSS color rule to reveal a secret hidden word."
+permalink: /invisible-ink/
+sitemap: false
+challenge_id: "invisible-ink"
+tier: "Stage 2 · Secret Words"
+hint1: "Right-click inside the dark dashed box and click Inspect! Look at the Styles panel on the right or bottom."
+hint2: "Find color: #07100d under element.style { } and click the little checkbox to turn it off! Then read the word!"
+victory_message: "Dragon spotted! Invisible ink is no match for your Styles panel!"
+lesson: "Websites can paint text the exact same color as the background to hide it, but turning off that one color rule reveals it right away!"
+next_url: "/secret-note/"
+challenge_script: "/assets/junior/invisible-ink.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #04 &middot; Stage 2</p>
+  <h1>Invisible Neon Ink</h1>
+  <p class="challenge-mission">
+    There is a secret word hiding inside the dashed box below &mdash; it is just painted the exact same dark color as
+    the background! Right-click inside the box, click <strong>Inspect</strong>, turn off the dark paint, and type the word!
+  </p>
+</section>
+
+<section class="stage-card">
+  <h2 class="stage-title">Mystery Paint Box</h2>
+  <div id="ink-box" class="ink-box">
+    <span id="hidden-word" style="color: #07100d;">DRAGON</span>
+  </div>
+
+  <h2 class="stage-title">Type the Secret Word</h2>
+  <form id="ink-form" class="inline-form" novalidate>
+    <label for="ink-answer" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Secret word</label>
+    <input type="text" id="ink-answer" class="lab-input" placeholder="Type the hidden word..." autocomplete="off">
+    <button type="submit" class="btn btn-primary">Check Word</button>
+  </form>
+  <p id="ink-feedback" class="feedback-banner" hidden></p>
+</section>

@@ -1,0 +1,35 @@
+---
+layout: junior
+title: "Rewrite Your Nametag"
+description: "Puzzle 06: Double-click text inside Elements to change GUEST to BOSS."
+permalink: /vip-nametag/
+sitemap: false
+challenge_id: "vip-nametag"
+tier: "Stage 2 · Secret Words"
+hint1: "Right-click right on the big word GUEST on your nametag and click Inspect!"
+hint2: "In the Elements panel, double-click the word GUEST inside <span id=\"nametag-text\">GUEST</span>, type BOSS, press Enter, and click Scan My Nametag!"
+victory_message: "Welcome, BOSS! You literally rewrote your own badge right on the screen!"
+lesson: "You can edit any text on a website right inside Chrome's Elements panel — which is also why you shouldn't trust screenshots of someone's grades or high scores!"
+next_url: "/paint-door/"
+challenge_script: "/assets/junior/vip-nametag.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #06 &middot; Stage 2</p>
+  <h1>Rewrite Your Nametag</h1>
+  <p class="challenge-mission">
+    The clubhouse robot bouncer only lets in someone whose badge says <strong>BOSS</strong> &mdash; right now yours says
+    <strong>GUEST</strong>! Inspect the word <strong>GUEST</strong>, change it to <code>BOSS</code>, and press
+    <strong>Scan My Nametag</strong>!
+  </p>
+</section>
+
+<section class="stage-card">
+  <div id="nametag-card" class="nametag-card">
+    <p class="nametag-hello">HELLO, MY NAME IS</p>
+    <span id="nametag-text" class="nametag-value">GUEST</span>
+  </div>
+
+  <button type="button" id="scan-nametag-btn" class="btn btn-primary vault-btn">Scan My Nametag</button>
+  <p id="nametag-feedback" class="feedback-banner" hidden></p>
+</section>

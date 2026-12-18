@@ -1,0 +1,7 @@
+title: "Junior Hacker Lab"
+description: "8 super simple Chrome DevTools puzzle challenges for young hackers."
+url: "https://junior.christensen.xyz"
+baseurl: ""
+lang: en-US
+exclude:
+  - README.md

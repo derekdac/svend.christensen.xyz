@@ -1,0 +1,40 @@
+---
+layout: junior
+title: "Magic X-Ray Glasses"
+description: "Puzzle 03: Flip type=\"password\" to type=\"text\" to see behind password dots."
+permalink: /xray-glasses/
+sitemap: false
+challenge_id: "xray-glasses"
+tier: "Stage 1 · Click & Unlock"
+hint1: "Right-click the secret box with the black dots and pick Inspect!"
+hint2: "Look for type=\"password\" on the <input> line. Double-click the word password, change it to text, and press Enter!"
+victory_message: "X-ray vision activated! PIZZA was hiding behind those dots the whole time!"
+lesson: "Password dots are just a disguise in the browser! Changing type=\"password\" to type=\"text\" turns off the disguise right away."
+next_url: "/invisible-ink/"
+challenge_script: "/assets/junior/xray-glasses.js"
+---
+
+<section class="challenge-intro">
+  <p class="challenge-kicker">Puzzle #03 &middot; Stage 1</p>
+  <h1>Magic X-Ray Glasses</h1>
+  <p class="challenge-mission">
+    A yummy secret word is already typed inside the dot box below! Use <strong>Inspect</strong> to peek behind the
+    dots, then type the secret word into the answer box!
+  </p>
+</section>
+
+<section class="stage-card">
+  <h2 class="stage-title">Secret Dot Box</h2>
+  <label for="xray-input" style="display:block; font-size:0.9rem; color:var(--lab-muted); margin-bottom:6px;">
+    Peek behind these dots with Inspect:
+  </label>
+  <input type="password" id="xray-input" class="lab-input" readonly style="margin-bottom: 22px;">
+
+  <h2 class="stage-title">Type the Secret Word</h2>
+  <form id="xray-form" class="inline-form" novalidate>
+    <label for="answer-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Secret word</label>
+    <input type="text" id="answer-input" class="lab-input" placeholder="Type what you saw..." autocomplete="off">
+    <button type="submit" class="btn btn-primary">Check Word</button>
+  </form>
+  <p id="xray-feedback" class="feedback-banner" hidden></p>
+</section>

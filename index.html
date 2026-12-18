@@ -1,0 +1,203 @@
+---
+layout: junior
+title: "Junior Hacker Lab"
+description: "8 super simple Chrome DevTools puzzle challenges for young hackers."
+permalink: /
+sitemap: false
+is_hub: true
+---
+<!-- Hi Junior Hacker! Peeking inside the code already? Awesome! -->
+
+<section class="hub-hero">
+  <p class="hub-kicker">8-Level Junior DevTools Lab</p>
+  <h1>Welcome to Junior Hacker Lab</h1>
+  <p class="hub-lead">
+    Every puzzle here lets you sneak past computer rules using <strong>one simple trick</strong> in Chrome DevTools.
+    No coding needed &mdash; just click, peek, and win!
+  </p>
+
+  <div class="guide-steps" aria-label="How to play in 3 easy steps">
+    <div class="guide-step">
+      <span class="guide-num">1</span>
+      <span><strong>Right-click</strong> something on the puzzle</span>
+    </div>
+    <div class="guide-step">
+      <span class="guide-num">2</span>
+      <span>Click <strong>Inspect</strong> at the bottom of the menu</span>
+    </div>
+    <div class="guide-step">
+      <span class="guide-num">3</span>
+      <span><strong>Change or delete</strong> the secret code!</span>
+    </div>
+  </div>
+
+  <div class="progress-panel">
+    <div class="progress-header">
+      <span>Mission Progress</span>
+      <span id="hub-progress-count">0 / 8 Cracked</span>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div id="hub-progress-fill" class="progress-fill"></div>
+    </div>
+  </div>
+</section>
+
+<section id="grand-finale" class="grand-finale" hidden>
+  <span class="grand-finale-badge">Junior Master Hacker Certificate &middot; 8 / 8</span>
+  <h2>You Cracked Every Single Puzzle!</h2>
+  <p>
+    Giant stop signs, sleeping robots, X-ray dots, invisible ink, secret notes, boss nametags, green laser doors, and
+    phone portals &mdash; nothing could stop you! Show Dad this screen to celebrate!
+  </p>
+  <div class="grand-finale-actions">
+    <button type="button" id="celebrate-again-btn" class="btn btn-emerald">Launch Victory Confetti</button>
+    <a href="https://alex.christensen.xyz/" class="btn btn-secondary">Ready for Bigger Challenges? &rarr;</a>
+  </div>
+</section>
+
+<section class="tier-section" aria-labelledby="stage-1">
+  <div class="tier-heading-row">
+    <h2 id="stage-1" class="tier-heading">
+      <span class="tier-tag">Stage 1</span>
+      Click &amp; Unlock
+    </h2>
+    <p class="tier-subtitle">Delete blockers, wake sleeping buttons, and peek behind dots.</p>
+  </div>
+
+  <div class="challenge-grid">
+    <a class="challenge-card" data-challenge="stop-sign" href="/stop-sign/">
+      <div class="card-top">
+        <span class="card-number">#01</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">The Giant Stop Sign</h3>
+      <p class="card-desc">A goofy red stop sign is blocking the prize button. Make the sign disappear so you can press it!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+
+    <a class="challenge-card" data-challenge="sleepy-robot" href="/sleepy-robot/">
+      <div class="card-top">
+        <span class="card-number">#02</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Wake Up the Sleepy Robot</h3>
+      <p class="card-desc">This cute robot&rsquo;s wake-up button is stuck asleep. Unlock the button to wake him up!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+
+    <a class="challenge-card" data-challenge="xray-glasses" href="/xray-glasses/">
+      <div class="card-top">
+        <span class="card-number">#03</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Magic X-Ray Glasses</h3>
+      <p class="card-desc">A yummy secret word is hiding behind password dots. Turn on X-ray vision to read it!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="tier-section" aria-labelledby="stage-2">
+  <div class="tier-heading-row">
+    <h2 id="stage-2" class="tier-heading">
+      <span class="tier-tag">Stage 2</span>
+      Secret Words
+    </h2>
+    <p class="tier-subtitle">Uncover hidden ink, spy notes, and rewrite your own badge.</p>
+  </div>
+
+  <div class="challenge-grid">
+    <a class="challenge-card" data-challenge="invisible-ink" href="/invisible-ink/">
+      <div class="card-top">
+        <span class="card-number">#04</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Invisible Neon Ink</h3>
+      <p class="card-desc">Someone painted a fierce creature word the exact same color as the box! Turn off the dark paint.</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+
+    <a class="challenge-card" data-challenge="secret-note" href="/secret-note/">
+      <div class="card-top">
+        <span class="card-number">#05</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">The Secret Green Note</h3>
+      <p class="card-desc">There is an invisible green note tucked inside this spy envelope. Peek inside the HTML to read it!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+
+    <a class="challenge-card" data-challenge="vip-nametag" href="/vip-nametag/">
+      <div class="card-top">
+        <span class="card-number">#06</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Rewrite Your Nametag</h3>
+      <p class="card-desc">Only the BOSS can enter the clubhouse &mdash; and your badge says GUEST. Change your own nametag!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="tier-section" aria-labelledby="stage-3">
+  <div class="tier-heading-row">
+    <h2 id="stage-3" class="tier-heading">
+      <span class="tier-tag">Stage 3</span>
+      Junior Bosses
+    </h2>
+    <p class="tier-subtitle">Use the color picker and phone mode to beat the final doors.</p>
+  </div>
+
+  <div class="challenge-grid">
+    <a class="challenge-card" data-challenge="paint-door" href="/paint-door/">
+      <div class="card-top">
+        <span class="card-number">#07</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Paint the Door Green</h3>
+      <p class="card-desc">This red laser door only opens when it is painted green. Use the Styles color picker to repaint it!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+
+    <a class="challenge-card" data-challenge="phone-shrink" href="/phone-shrink/">
+      <div class="card-top">
+        <span class="card-number">#08</span>
+        <span class="card-status">LOCKED</span>
+      </div>
+      <h3 class="card-title">Shrink to Phone Size</h3>
+      <p class="card-desc">Only tiny phone screens can squeeze through the final portal. Turn your big screen into a phone!</p>
+      <div class="card-foot">
+        <span>Start Puzzle</span>
+        <span>&rarr;</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<div class="hub-footer-bar">
+  <p class="hub-footer-note">
+    <strong>Remember:</strong> Rules that only live on your screen can be changed with Inspect!
+  </p>
+  <button type="button" id="reset-progress-btn" class="btn btn-ghost">Reset All Progress</button>
+</div>
