@@ -3,21 +3,22 @@
    ========================================================================== */
 
 :root {
-  --lab-paper: #060b09;
-  --lab-surface: #0c1411;
-  --lab-surface-soft: #07100d;
-  --lab-border: #1a3529;
-  --lab-border-strong: #2a5943;
-  --lab-ink: #e4fce9;
-  --lab-muted: #8cb29f;
+  --lab-paper: #090612;
+  --lab-surface: #120d21;
+  --lab-surface-soft: #0d0919;
+  --lab-border: #2b1f4a;
+  --lab-border-strong: #4a327a;
+  --lab-ink: #f3ecff;
+  --lab-muted: #a998c9;
 
   --lab-cobalt: #00e5ff;
   --lab-cobalt-hover: #00b8d4;
   --lab-cobalt-soft: rgba(0, 229, 255, 0.12);
 
-  --lab-emerald: #00ff88;
-  --lab-emerald-soft: rgba(0, 255, 136, 0.12);
-  --lab-emerald-border: #16a34a;
+  /* Purple primary accent (variable name kept for layout/JS compatibility) */
+  --lab-emerald: #c084fc;
+  --lab-emerald-soft: rgba(192, 132, 252, 0.14);
+  --lab-emerald-border: #9333ea;
 
   --lab-gold: #ffd166;
   --lab-gold-soft: rgba(255, 209, 102, 0.13);
@@ -60,11 +61,11 @@ body {
 body.lab-body {
   background-color: var(--lab-paper);
   background-image:
-    radial-gradient(ellipse 80% 420px at 50% 0%, rgba(0, 255, 136, 0.12), transparent 70%),
+    radial-gradient(ellipse 80% 420px at 50% 0%, rgba(192, 132, 252, 0.16), transparent 70%),
     repeating-linear-gradient(
       to bottom,
-      rgba(0, 255, 136, 0.025) 0,
-      rgba(0, 255, 136, 0.025) 1px,
+      rgba(192, 132, 252, 0.03) 0,
+      rgba(192, 132, 252, 0.03) 1px,
       transparent 1px,
       transparent 4px
     );
@@ -95,7 +96,7 @@ code {
 
 /* Header */
 .lab-header {
-  background: rgba(8, 15, 12, 0.92);
+  background: rgba(11, 7, 22, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 2px solid var(--lab-border);
   position: sticky;
@@ -131,7 +132,7 @@ code {
   align-items: center;
   justify-content: center;
   background: var(--lab-emerald);
-  color: #04120a;
+  color: #120624;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 700;
@@ -255,25 +256,25 @@ code {
 }
 
 .btn-emerald {
-  background: #00ff88;
-  color: #04120a;
-  border-color: #16a34a;
-  box-shadow: 0 3px 0 #0f6e34;
+  background: #c084fc;
+  color: #120624;
+  border-color: #9333ea;
+  box-shadow: 0 3px 0 #581c87;
 }
 
 .btn-emerald:hover:not(:disabled) {
-  background: #33ffa0;
+  background: #d8b4fe;
 }
 
 .btn-secondary {
-  background: #0f1c17;
+  background: #18102b;
   color: var(--lab-ink);
   border-color: var(--lab-border-strong);
-  box-shadow: 0 3px 0 #040907;
+  box-shadow: 0 3px 0 #06040d;
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: #14261f;
+  background: #22163b;
   border-color: var(--lab-cobalt);
 }
 
@@ -297,7 +298,7 @@ code {
 }
 
 .btn-ghost:hover:not(:disabled) {
-  background: #0f1c17;
+  background: #18102b;
   color: var(--lab-ink);
   border-color: var(--lab-border-strong);
 }
@@ -335,7 +336,7 @@ code {
   letter-spacing: -0.025em;
   margin: 0 0 10px;
   color: var(--lab-ink);
-  text-shadow: 0 0 22px rgba(0, 255, 136, 0.25);
+  text-shadow: 0 0 22px rgba(192, 132, 252, 0.3);
 }
 
 .hub-hero h1::after {
@@ -420,19 +421,19 @@ code {
 .progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #00e5ff, #00ff88);
-  box-shadow: 0 0 12px rgba(0, 255, 136, 0.4);
+  background: linear-gradient(90deg, #00e5ff, #c084fc);
+  box-shadow: 0 0 12px rgba(192, 132, 252, 0.45);
   transition: width 0.35s ease;
 }
 
 /* Grand Finale Master Certificate */
 .grand-finale {
-  background: #082115;
+  background: #1a0e30;
   border: 2px solid var(--lab-emerald);
   border-radius: var(--radius-lg);
   padding: 28px;
   margin-bottom: 28px;
-  box-shadow: 0 6px 26px rgba(0, 255, 136, 0.16);
+  box-shadow: 0 6px 26px rgba(192, 132, 252, 0.18);
 }
 
 .grand-finale-badge {
@@ -443,7 +444,7 @@ code {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   background: var(--lab-emerald);
-  color: #04120a;
+  color: #120624;
   padding: 5px 11px;
   border-radius: 6px;
   margin-bottom: 10px;
@@ -453,12 +454,12 @@ code {
   font-family: var(--font-display);
   font-size: 1.65rem;
   margin: 0 0 8px;
-  color: #d8ffe9;
+  color: #f3e8ff;
 }
 
 .grand-finale p {
   margin: 0 0 18px;
-  color: #a7f3c8;
+  color: #d8b4fe;
 }
 
 .grand-finale-actions {
@@ -505,9 +506,9 @@ code {
 }
 
 #stage-1 .tier-tag {
-  color: #00ff88;
-  border-color: rgba(0, 255, 136, 0.45);
-  background: rgba(0, 255, 136, 0.1);
+  color: #c084fc;
+  border-color: rgba(192, 132, 252, 0.45);
+  background: rgba(192, 132, 252, 0.12);
 }
 
 #stage-2 .tier-tag {
@@ -543,7 +544,7 @@ code {
   padding: 20px;
   text-decoration: none;
   color: var(--lab-ink);
-  box-shadow: 0 3px 0 #030706;
+  box-shadow: 0 3px 0 #04020a;
   transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
 }
 
@@ -555,8 +556,8 @@ code {
 
 .challenge-card.is-solved {
   border-color: var(--lab-emerald);
-  background: #0a2016;
-  box-shadow: 0 4px 20px rgba(0, 255, 136, 0.18);
+  background: #1b1033;
+  box-shadow: 0 4px 20px rgba(192, 132, 252, 0.2);
 }
 
 .card-top {
@@ -711,7 +712,7 @@ code {
 }
 
 .lab-input::placeholder {
-  color: #5b7f6e;
+  color: #7a689c;
 }
 
 .lab-input:focus {
@@ -754,11 +755,11 @@ code {
 
 /* Victory Card */
 .victory-card {
-  background: #082115;
+  background: #1a0e30;
   border: 2px solid var(--lab-emerald);
   border-radius: var(--radius-lg);
   padding: 26px;
-  box-shadow: 0 6px 26px rgba(0, 255, 136, 0.18);
+  box-shadow: 0 6px 26px rgba(192, 132, 252, 0.2);
   margin-bottom: 22px;
   scroll-margin-top: 76px;
 }
@@ -776,7 +777,7 @@ code {
   flex-shrink: 0;
   border-radius: 12px;
   background: var(--lab-emerald);
-  color: #04120a;
+  color: #120624;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -796,18 +797,18 @@ code {
   font-family: var(--font-display);
   font-size: 1.4rem;
   margin: 0;
-  color: #d8ffe9;
+  color: #f3e8ff;
 }
 
 .victory-message {
   margin: 0 0 14px;
-  color: #a7f3c8;
+  color: #d8b4fe;
   font-weight: 500;
 }
 
 .victory-lesson {
-  background: #06140d;
-  border: 1.5px solid #1f6b43;
+  background: #110921;
+  border: 1.5px solid #6b21a8;
   border-radius: var(--radius-md);
   padding: 15px 17px;
   margin-bottom: 18px;
@@ -1005,7 +1006,7 @@ code {
 
 /* 4. Invisible Neon Ink */
 .ink-box {
-  background: #07100d;
+  background: #0d0919;
   border: 2px dashed var(--lab-border-strong);
   border-radius: var(--radius-md);
   padding: 18px;

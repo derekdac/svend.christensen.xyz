@@ -26,7 +26,7 @@
       } else if (feedback) {
         feedback.hidden = false;
         feedback.className = "feedback-banner is-error";
-        feedback.textContent = "Nope! Right-click inside the dashed box -> Inspect, and uncheck color: #07100d!";
+        feedback.textContent = "Nope! Right-click inside the dashed box -> Inspect, and uncheck color: #0d0919!";
       }
     });
   });
